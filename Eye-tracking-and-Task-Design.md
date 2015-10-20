@@ -1,6 +1,6 @@
 Fixation point
 - Start after stable fixation
- -identify area of fixation
+-- identify area of fixation
 
 Randomness of timing in target presentation (latency)
 Random variation in direction of target
