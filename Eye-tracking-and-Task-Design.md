@@ -1,5 +1,5 @@
 * Fixation point
-* Start after stable fixation
+* Start after stable fixation..
 ..* identify area of fixation
 
 * Randomness of timing in target presentation (latency)
