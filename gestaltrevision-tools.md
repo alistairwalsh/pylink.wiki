@@ -68,3 +68,41 @@ MODULE CHECK
     PsychoPy: build experiments
         Not found, please (re-)install
     IPython: interactive notebooks
+
+So my install is missing psychopy_ext, seaborn, PyMVPA, NiBabel, Svgwrite, psychopy.
+
+To fix that, I'll install seaborn with conda
+
+```{Python}
+conda install seaborn
+```
+
+I'll install the others with pip because conda doesn't have installs for them
+
+``{Python}
+
+pip install psychopy
+pip install Psychopy_ext
+pip install svgwrite
+pip install nibabel
+
+```
+
+PyMVPA is a little more involved
+
+from [](http://atmarkplant.com/install-swig-for-mac-os-x/)
+install pcre and swig
+
+*this works
+
+http://www.jonaskaplan.com/pymvpainstallation.php#step6
+*use 
+brew install swig
+ 
+  523  source activate psychopy
+  517  cd PyMVPA-upstream-2.4.0.1
+  519  sudo make 3rd
+  520  sudo python setup.py build_ext
+  521  sudo python setup.py install
+  522  python
+ 
