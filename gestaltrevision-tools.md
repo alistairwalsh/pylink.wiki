@@ -20,3 +20,51 @@ The first step would be to create a Python 2.7 environment that is separate from
 ```{Python}
 conda create -n psychopy anaconda python=2.7
 ```
+
+then activate that environment 
+
+```{Python}
+source activate psychopy
+```
+
+then run the installation script (you'll need to be in the python_for_visres folder)
+
+```{Python}
+ipython check_install.py
+```
+
+This will run and give you a report on which parts are there and which are missing
+
+MODULE CHECK
+
+    Python: base installation
+        OK
+    Spyder: IDE
+        OK
+    NumPy: numerical computing
+        OK
+    SciPy: scientific functions
+        OK
+    Matplotlib: plot graphs
+        OK
+    PsychoPy_ext: streamline research
+        Not found, please (re-)install
+    Seaborn: statistical data visualization
+        Not found, please (re-)install
+    Docutils: documentation utilities
+        OK
+    Svgwrite: create svg images
+        Not found, please (re-)install
+    Pandas: data analysis toolkit
+        OK
+    NiBabel: access neuroimaging files
+        Not found, please (re-)install
+    h5py: store huge amounts of numerical data
+        OK
+    PyMVPA: fMRI MVPA package
+        Not found, please (re-)install
+    Pillow: handle images
+        OK
+    PsychoPy: build experiments
+        Not found, please (re-)install
+    IPython: interactive notebooks
