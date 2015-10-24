@@ -105,4 +105,9 @@ brew install swig
   520  sudo python setup.py build_ext
   521  sudo python setup.py install
   522  python
- 
+
+* instal wxpython too
+
+```{Python}
+conda install wxpython
+```
