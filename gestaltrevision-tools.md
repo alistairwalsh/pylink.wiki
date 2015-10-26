@@ -8,6 +8,8 @@
 Interesting tool created by Gestaltrevision for running Psychopy experiments
 <https://github.com/qbilius/psychopy_ext>
 
+N.B The easiest way to achieve a dev environment and an experimental environment that is consistent might be with a linux environment on virtual box <http://neuro.debian.net/vm.html>
+
 
 ##Installing this repo 
 
