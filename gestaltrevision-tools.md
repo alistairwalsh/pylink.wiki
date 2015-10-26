@@ -10,6 +10,8 @@ Interesting tool created by Gestaltrevision for running Psychopy experiments
 
 N.B The easiest way to achieve a dev environment and an experimental environment that is consistent might be with a linux environment on virtual box <http://neuro.debian.net/vm.html>
 
+[Neurodebian Image for OSX](http://mirror.aarnet.edu.au/pub/neurodebian/vm/NeuroDebian_8.0.0_amd64.ova)
+
 
 ##Installing this repo 
 
