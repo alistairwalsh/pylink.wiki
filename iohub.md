@@ -11,3 +11,15 @@ psychopy.iohub requires the following extra dependencies to be installed:
 - __numexpr__ Fast numerical array expression evaluator for Python and NumPy.
 - __pytables__ PyTables is a package for managing hierarchical datasets.
 - __pyYAML__ PyYAML is a YAML parser and emitter for Python.
+
+Windows installations only
+
+__pyHook__ Python wrapper for global input hooks in Windows.
+
+Linux installations only
+
+__python-xlib__ The Python X11R6 client-side implementation.
+
+OSX installations only
+
+__pyobjc__ : A Python ObjectiveC binding.
